@@ -1,4 +1,3 @@
-import './styles/index.css';
 import { S } from './state.js';
 import { $ } from './lib/util.js';
 import { initStorage } from './storage.js';
