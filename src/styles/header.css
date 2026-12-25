@@ -1,0 +1,11 @@
+.hd{text-align:center;padding:40px 0 0;position:relative}
+.hd h1{font:400 clamp(64px,13vw,112px)/.9 "Mesa Lane","DM Sans",sans-serif;color:var(--tom);margin:0}
+.est{margin:10px 0 0;font-size:14px;color:var(--mute)}
+.rule{border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);height:4px;margin:22px 0 0}
+.mode{position:absolute;right:0;top:16px;border:0;background:none;color:var(--mute);font-size:14px;min-height:40px;padding:0 4px}
+.mode:hover{color:var(--ink)}
+.nav{display:flex;justify-content:center;gap:clamp(16px,4vw,40px);flex-wrap:wrap;padding:14px 0 0}
+.tab{border:0;background:none;padding:8px 2px;min-height:44px;font-size:17px;font-weight:600;color:var(--mute);border-bottom:2px solid transparent}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--tom)}
+.tab .n{font-weight:400;margin-left:4px}
+.stats{text-align:center;font-size:14px;color:var(--mute);margin:4px 0 0}

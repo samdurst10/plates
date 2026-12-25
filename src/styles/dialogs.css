@@ -1,0 +1,79 @@
+.ov{position:fixed;inset:0;background:rgba(31,22,17,.6);display:none;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow-y:auto;z-index:20}
+.ov.on{display:flex}
+.sheet{background:var(--paper);border-radius:16px;width:min(600px,100%);padding:clamp(20px,4vw,32px);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.sheet h2{margin:0 0 6px;font:400 38px/1 "Mesa Lane","DM Sans",sans-serif;color:var(--tom)}
+.fl{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+.fl small{font-weight:400;color:var(--mute)}
+.sheet input[type=text],.sheet input[type=date],.sheet textarea{width:100%;border:1px solid var(--line);background:var(--field);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px}
+.sheet textarea{min-height:80px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.drop{display:flex;gap:14px;align-items:center;border:1px dashed var(--line);border-radius:12px;padding:10px;cursor:pointer}
+.drop.over{border-color:var(--tom)}
+.drop .pv{width:72px;flex:none;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:var(--shade)}
+.drop .pv img,.drop .pv svg{width:100%;height:100%;object-fit:cover;display:block}
+.drop .tx{font-size:14px;color:var(--mute)}
+.drop .tx b{display:block;color:var(--ink);font-size:15px}
+.linkb{border:0;background:none;color:var(--tom);font-weight:700;padding:6px 0;font-size:14px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1px solid var(--line);background:var(--field);border-radius:999px;min-height:42px;padding:0 14px;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.feel button{display:flex;align-items:center;gap:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%}
+.dot.love{background:var(--love)}.dot.ok{background:var(--ok)}.dot.meh{background:var(--meh)}
+.feel button[aria-pressed=true] .dot{box-shadow:0 0 0 2px var(--paper)}
+.tagpick button{font-weight:500;font-size:14px;min-height:38px}
+.tagpick button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#24343d;font-weight:700}
+.addtag{display:flex;gap:6px;margin-top:6px}
+.addtag input{flex:1}
+.dlist{display:grid;gap:6px}
+.drow{display:flex;gap:6px}
+.drow input{flex:1}
+.drow button,.addtag button{border:1px solid var(--line);background:transparent;border-radius:10px;min-width:44px;min-height:44px;font-size:17px}
+.drow .fv[aria-pressed=true]{background:var(--tom);border-color:var(--tom);color:var(--on)}
+.ghost{border:1px dashed var(--line);background:transparent;border-radius:10px;padding:8px 12px;min-height:40px;font-size:14px;margin-top:6px}
+.chk{display:flex;align-items:center;gap:10px;margin-top:14px;min-height:44px}
+.scrow{display:flex;align-items:center;gap:12px}
+.scrow input[type=range]{flex:1;accent-color:var(--tom);height:44px}
+.scrow input[type=range].unset{opacity:.35}
+.scrow input[type=number]{width:84px;border:1px solid var(--line);background:var(--field);border-radius:10px;padding:0 10px;font-size:20px;font-weight:700;min-height:44px;text-align:center;font-variant-numeric:tabular-nums}
+.chk input{width:22px;height:22px;accent-color:var(--tom)}
+.fbtns{display:flex;justify-content:flex-end;gap:8px;margin-top:20px;flex-wrap:wrap}
+.fbtns button{min-height:46px;border-radius:999px;padding:0 20px;font-weight:700;border:1px solid var(--line);background:transparent}
+.fbtns .save{background:var(--tom);border-color:var(--tom);color:var(--on)}
+.err{color:var(--meh);font-size:14px;min-height:20px;margin-top:6px}
+/* detail */
+.det{width:min(560px,100%);background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.det .shot{border-radius:0;aspect-ratio:4/3}
+.dbody{padding:clamp(20px,4vw,30px)}
+.dh{display:flex;align-items:flex-start;gap:14px}
+.dh h2{flex:1;margin:0;font:400 clamp(32px,6vw,42px)/1 "Mesa Lane","DM Sans",sans-serif;overflow-wrap:anywhere}
+.dh .sc{font-size:32px;line-height:1}
+.dm{color:var(--mute);font-size:15px;margin:8px 0 0}
+.dsec{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.dsec h4{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--mute)}
+.dsec ul{margin:0;padding-left:18px}
+.dsec p{margin:0;white-space:pre-wrap}
+.fav{color:var(--tom);font-weight:700}
+.dacts{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.dacts button{min-height:42px;border-radius:999px;padding:0 14px;font-weight:600;border:1px solid var(--line);background:transparent;font-size:14px}
+.dacts .del{color:var(--meh)}
+.dacts .x{margin-left:auto}
+/* compare */
+.cmp{width:min(620px,100%);text-align:center;color:#fbf7ef}
+.cmp h2{font:400 clamp(32px,6vw,44px)/1 "Mesa Lane","DM Sans",sans-serif;margin:8px 0 6px}
+.cmp .hint{opacity:.8;font-size:14px;margin:0 0 20px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center}
+.pick{background:var(--paper);color:var(--ink);border:0;padding:8px 8px 12px;border-radius:14px;text-align:left;transition:transform .15s}
+.pick:hover,.pick:focus-visible{transform:translateY(-4px)}
+.pick .shot{aspect-ratio:1}
+.pick .nm{display:block;font-weight:700;margin:8px 4px 0}
+.pick .cm{margin:0 4px}
+.vs{font:400 26px "Mesa Lane","DM Sans",sans-serif;color:#f5c2b3}
+.cmpb{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.cmpb button{min-height:44px;border-radius:999px;padding:0 16px;font-weight:600;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fbf7ef}
+.cmp .feel{justify-content:center;margin-top:8px}
+.cmp .feel button{min-height:54px;font-size:17px;padding:0 20px;background:var(--paper);color:var(--ink);border:0}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--paper);border-radius:12px;padding:10px 10px 10px 16px;display:flex;gap:12px;align-items:center;transition:transform .25s;z-index:40;max-width:calc(100% - 24px)}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.toast button{border:0;background:var(--tom);color:var(--on);font-weight:700;border-radius:999px;padding:6px 14px;min-height:36px}

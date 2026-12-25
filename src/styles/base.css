@@ -1,0 +1,17 @@
+/* VOICE: bold, playful, sticker-book fun
+   IDEA: every meal is a sticker — white cards with thick black outlines and hard offset shadows on cream
+   PICTURE: chunky photo cards with bright score pills; rankings as a sticker menu
+   COLOUR and TYPE: cream ground, orange lead, sky blue and butter yellow support, black ink; Mesa Lane display, DM Sans body
+   LAYOUT: big left title, pill tabs, toolbar, card grid, chunky menu card */
+@font-face{font-family:"Mesa Lane";src:url("/fonts/mesa-lane.woff2") format("woff2");font-display:swap}
+:root{color-scheme:light;--bg:#fbf0dc;--paper:#ffffff;--ink:#3d1420;--deep:#3d1420;--mute:#6a5953;--line:rgba(61,20,32,.18);--tom:#f2845c;--rose:#ffd2bb;--sky:#8fd0f2;--but:#ffd84d;--field:#ffffff;--love:#7fd99a;--ok:#ffd84d;--meh:#ff8f7a;--shade:rgba(61,20,32,.06);--k:#7a1f35;--rim:#fffaf0;--ph1:#fbd8c3;--ph2:#f8ccb3;--ph3:#fde3d2;--phbar:#f1dccd;--phl:rgba(122,31,53,.35);--on:#3d1420}
+html.dark{color-scheme:dark;--bg:#2a1018;--paper:#3a1824;--ink:#fbf0dc;--mute:#c9b9ad;--line:rgba(251,240,220,.2);--field:#451d2a;--shade:rgba(251,240,220,.07);--k:#efbfa8;--tom:#ffb48e;--rose:#ffb48e;--rim:#3a1824;--ph1:#4d2230;--ph2:#56283a;--ph3:#47202c;--phbar:#43212e;--phl:rgba(255,180,142,.5);--on:#2a1018}
+html,body{background:var(--bg)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--tom);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.sign{font-family:"Mesa Lane","DM Sans",sans-serif;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -1,0 +1,29 @@
+.types{grid-column:1/-1;display:flex;gap:18px;padding:12px 0 14px;font-size:14px}
+.types button{border:0;background:none;padding:4px 0;min-height:36px;color:var(--mute);font-weight:600}
+.types button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rose);text-decoration-thickness:2px;text-underline-offset:6px}
+.kind{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tom)}
+/* custom dropdowns */
+.dd{position:relative;display:inline-block}
+.bar .dd{flex:none}
+.dd select{position:absolute!important;opacity:0;pointer-events:none;width:1px;height:1px}
+.dd-btn{display:inline-flex;align-items:center;gap:10px;height:44px;border:0;background:none;border-bottom:1.5px solid var(--k);padding:0 2px;font-weight:600;color:var(--ink);font-size:15px;white-space:nowrap;cursor:pointer}
+.dd-btn .chev{width:18px;height:18px;border-radius:50%;background:var(--tom);display:grid;place-items:center;transition:transform .2s ease}
+.dd-btn .chev::before{content:"";width:5px;height:5px;border:solid var(--on);border-width:0 1.8px 1.8px 0;transform:translateY(-1px) rotate(45deg)}
+.dd.open .chev{transform:rotate(180deg)}
+.dd.on .dd-btn{color:var(--tom);border-bottom-color:var(--tom)}
+.dd-btn:focus-visible{outline:2px solid var(--tom);outline-offset:4px}
+.dd-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:15;min-width:max(100%,210px);max-height:320px;overflow:auto;background:var(--paper);border:1.5px solid var(--k);border-radius:16px;padding:6px;box-shadow:6px 6px 0 var(--rose);transform-origin:top left;animation:ddin .16s ease-out}
+.dd.right .dd-menu{left:auto;right:0;transform-origin:top right}
+@keyframes ddin{from{opacity:0;transform:translateY(-6px) scale(.97)}to{opacity:1;transform:none}}
+.dd-menu[hidden]{display:none}
+.dd-opt{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;text-align:left;padding:10px 12px;border-radius:10px;font-size:15px;color:var(--ink);min-height:42px;cursor:pointer}
+.dd-opt::before{content:"";width:8px;height:8px;border-radius:50%;flex:none;border:1.5px solid var(--line)}
+.dd-opt:hover,.dd-opt.act{background:var(--shade)}
+.dd-opt[aria-selected=true]{font-weight:700}
+.dd-opt[aria-selected=true]::before{background:var(--tom);border-color:var(--tom)}
+.filters{gap:10px 22px}
+.ac{position:relative}
+.ac-menu{top:calc(100% + 6px);right:0;min-width:0}
+.ac-menu .dd-opt::before{display:none}
+.ac-menu .dd-opt{display:block;line-height:22px}
+.ac-menu .dd-opt b{color:var(--tom)}
