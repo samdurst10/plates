@@ -1,0 +1,4 @@
+.DS_Store
+# Mesa Lane is a third-party font (damntype.com); not redistributed here.
+# Without it the page falls back to DM Sans.
+fonts/mesa-lane.woff2
